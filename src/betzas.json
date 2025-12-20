@@ -1,0 +1,5915 @@
+{
+  "K": {
+    "slides": {
+      "FR": 2,
+      "FL": 2,
+      "BR": 2,
+      "BL": 2,
+      "F": 2,
+      "R": 2,
+      "B": 2,
+      "L": 2
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "CP": {
+    "slides": {
+      "F": 1,
+      "R": 1,
+      "B": 1,
+      "L": 1,
+      "FR": 1,
+      "FL": 1,
+      "BR": 1,
+      "BL": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "GG": {
+    "slides": {
+      "FR": 40,
+      "FL": 40,
+      "BR": 40,
+      "BL": 40,
+      "F": 40,
+      "R": 40,
+      "B": 40,
+      "L": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "GLG": {
+    "slides": {
+      "F": 1,
+      "R": 1,
+      "B": 1,
+      "L": 1,
+      "FR": 1,
+      "FL": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "FCH": {
+    "slides": {
+      "F": 40,
+      "R": 40,
+      "B": 40,
+      "L": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "RIG": {
+    "slides": {
+      "FL": 1,
+      "BL": 1,
+      "F": 1,
+      "B": 1,
+      "L": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "RA": {
+    "slides": {
+      "F": 1,
+      "R": 40,
+      "B": 1,
+      "L": 1,
+      "FR": 40,
+      "FL": 1,
+      "BR": 40,
+      "BL": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "LG": {
+    "slides": {
+      "FR": 1,
+      "BR": 1,
+      "F": 1,
+      "B": 1,
+      "R": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "LA": {
+    "slides": {
+      "F": 1,
+      "R": 1,
+      "B": 1,
+      "L": 40,
+      "FR": 1,
+      "FL": 40,
+      "BR": 1,
+      "BL": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "RS": {
+    "slides": {
+      "FR": 2,
+      "FL": 2,
+      "BR": 2,
+      "BL": 2,
+      "F": 40,
+      "R": 40,
+      "B": 40,
+      "L": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "CST": {
+    "slides": {
+      "FR": 3,
+      "FL": 3,
+      "BR": 3,
+      "BL": 3,
+      "F": 40,
+      "R": 40,
+      "B": 40,
+      "L": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "FK": {
+    "slides": {
+      "FR": 40,
+      "FL": 40,
+      "BR": 40,
+      "BL": 40,
+      "F": 40,
+      "R": 40,
+      "B": 40,
+      "L": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "FDE": {
+    "slides": {
+      "FR": 40,
+      "FL": 40,
+      "BR": 40,
+      "BL": 40,
+      "F": 40,
+      "B": 40,
+      "R": 5,
+      "L": 5
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "WDV": {
+    "slides": {
+      "F": 2,
+      "R": 2,
+      "B": 2,
+      "L": 2,
+      "FR": 40,
+      "FL": 40,
+      "BR": 40,
+      "BL": 40
+    },
+    "jumps": [
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        -3
+      ],
+      [
+        -3,
+        3
+      ],
+      [
+        -3,
+        -3
+      ]
+    ],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": [
+      [
+        {
+          "jumps": [
+            [
+              3,
+              3
+            ]
+          ],
+          "slides": {},
+          "canContinueAfterCapture": false
+        },
+        {
+          "jumps": [],
+          "slides": {
+            "FR": 2
+          }
+        }
+      ],
+      [
+        {
+          "jumps": [
+            [
+              3,
+              -3
+            ]
+          ],
+          "slides": {},
+          "canContinueAfterCapture": false
+        },
+        {
+          "jumps": [],
+          "slides": {
+            "BR": 2
+          }
+        }
+      ],
+      [
+        {
+          "jumps": [
+            [
+              -3,
+              3
+            ]
+          ],
+          "slides": {},
+          "canContinueAfterCapture": false
+        },
+        {
+          "jumps": [],
+          "slides": {
+            "FL": 2
+          }
+        }
+      ],
+      [
+        {
+          "jumps": [
+            [
+              -3,
+              -3
+            ]
+          ],
+          "slides": {},
+          "canContinueAfterCapture": false
+        },
+        {
+          "jumps": [],
+          "slides": {
+            "BL": 2
+          }
+        }
+      ]
+    ]
+  },
+  "CDV": {
+    "slides": {
+      "F": 2,
+      "R": 2,
+      "B": 2,
+      "L": 2,
+      "FR": 40,
+      "FL": 40,
+      "BR": 40,
+      "BL": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "ED": {
+    "slides": {
+      "FR": 1,
+      "FL": 1,
+      "B": 1,
+      "F": 2,
+      "BR": 40,
+      "BL": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "RDM": {
+    "slides": {
+      "F": 1,
+      "R": 40,
+      "B": 40,
+      "L": 40,
+      "FR": 1,
+      "FL": 1,
+      "BR": 40,
+      "BL": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "FDM": {
+    "slides": {
+      "FR": 40,
+      "FL": 40,
+      "BR": 40,
+      "BL": 40,
+      "F": 5,
+      "B": 5,
+      "R": 40,
+      "L": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "RH": {
+    "slides": {
+      "B": 1,
+      "FR": 40,
+      "FL": 40,
+      "F": 40
+    },
+    "jumps": [
+      [
+        2,
+        -2
+      ],
+      [
+        -2,
+        -2
+      ]
+    ],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "BC": {
+    "slides": {
+      "FR": 2,
+      "FL": 2,
+      "BR": 2,
+      "BL": 2,
+      "F": 2,
+      "R": 2,
+      "L": 2
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "BO": {
+    "slides": {
+      "FR": 3,
+      "FL": 3,
+      "BR": 3,
+      "BL": 3,
+      "R": 2,
+      "L": 2,
+      "F": 3
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "T": {
+    "slides": {
+      "FR": 40,
+      "FL": 40,
+      "BR": 40,
+      "BL": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": [
+      [
+        {
+          "jumps": [],
+          "slides": {
+            "FR": 40,
+            "BL": 40
+          },
+          "canContinueAfterCapture": false
+        },
+        {
+          "jumps": [],
+          "slides": {
+            "FL": 40,
+            "BR": 40
+          }
+        }
+      ],
+      [
+        {
+          "jumps": [],
+          "slides": {
+            "FL": 40,
+            "BR": 40
+          },
+          "canContinueAfterCapture": false
+        },
+        {
+          "jumps": [],
+          "slides": {
+            "FR": 40,
+            "BL": 40
+          }
+        }
+      ]
+    ]
+  },
+  "RME": {
+    "slides": {
+      "F": 40,
+      "R": 40,
+      "B": 40,
+      "L": 40,
+      "BL": 2,
+      "FR": 40,
+      "FL": 40,
+      "BR": 40
+    },
+    "jumps": [
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        -2
+      ]
+    ],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "FLE": {
+    "slides": {
+      "FR": 40,
+      "FL": 40,
+      "BR": 40,
+      "BL": 40,
+      "F": 40,
+      "R": 40,
+      "B": 40,
+      "L": 40
+    },
+    "jumps": [
+      [
+        2,
+        2
+      ],
+      [
+        -2,
+        2
+      ]
+    ],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "LME": {
+    "slides": {
+      "F": 40,
+      "R": 40,
+      "B": 40,
+      "L": 40,
+      "FR": 40,
+      "FL": 40,
+      "BL": 40,
+      "BR": 2
+    },
+    "jumps": [
+      [
+        -2,
+        2
+      ],
+      [
+        -2,
+        -2
+      ]
+    ],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "FD": {
+    "slides": {
+      "F": 2,
+      "B": 2,
+      "FR": 40,
+      "FL": 40,
+      "BR": 40,
+      "BL": 40,
+      "R": 40,
+      "L": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "FF": {
+    "slides": {
+      "FR": 40,
+      "FL": 40,
+      "BR": 40,
+      "BL": 40,
+      "R": 40,
+      "L": 40,
+      "F": 5,
+      "B": 5
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "W": {
+    "slides": {
+      "F": 40,
+      "B": 40,
+      "BR": 40,
+      "BL": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "GWH": {
+    "slides": {
+      "FR": 40,
+      "FL": 40,
+      "BR": 40,
+      "BL": 40,
+      "F": 40,
+      "B": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "RR": {
+    "slides": {
+      "B": 1,
+      "FR": 40,
+      "FL": 40,
+      "BR": 1,
+      "BL": 1,
+      "F": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "TF": {
+    "slides": {
+      "FR": 40,
+      "FL": 40,
+      "BR": 40,
+      "BL": 40,
+      "F": 40,
+      "B": 40
+    },
+    "jumps": [
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        -2
+      ],
+      [
+        -2,
+        2
+      ],
+      [
+        -2,
+        -2
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        -3
+      ],
+      [
+        -3,
+        3
+      ],
+      [
+        -3,
+        -3
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        -2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        -3
+      ]
+    ],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": [
+      [
+        {
+          "jumps": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "slides": {},
+          "canContinueAfterCapture": false
+        },
+        {
+          "jumps": [],
+          "slides": {
+            "FR": 40
+          }
+        }
+      ],
+      [
+        {
+          "jumps": [
+            [
+              2,
+              -2
+            ],
+            [
+              3,
+              -3
+            ]
+          ],
+          "slides": {},
+          "canContinueAfterCapture": false
+        },
+        {
+          "jumps": [],
+          "slides": {
+            "BR": 40
+          }
+        }
+      ],
+      [
+        {
+          "jumps": [
+            [
+              -2,
+              2
+            ],
+            [
+              -3,
+              3
+            ]
+          ],
+          "slides": {},
+          "canContinueAfterCapture": false
+        },
+        {
+          "jumps": [],
+          "slides": {
+            "FL": 40
+          }
+        }
+      ],
+      [
+        {
+          "jumps": [
+            [
+              -2,
+              -2
+            ],
+            [
+              -3,
+              -3
+            ]
+          ],
+          "slides": {},
+          "canContinueAfterCapture": false
+        },
+        {
+          "jumps": [],
+          "slides": {
+            "BL": 40
+          }
+        }
+      ],
+      [
+        {
+          "jumps": [
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "slides": {},
+          "canContinueAfterCapture": false
+        },
+        {
+          "jumps": [],
+          "slides": {
+            "F": 40
+          }
+        }
+      ],
+      [
+        {
+          "jumps": [
+            [
+              0,
+              -2
+            ],
+            [
+              0,
+              -3
+            ]
+          ],
+          "slides": {},
+          "canContinueAfterCapture": false
+        },
+        {
+          "jumps": [],
+          "slides": {
+            "B": 40
+          }
+        }
+      ]
+    ]
+  },
+  "WT": {
+    "slides": {
+      "F": 2,
+      "B": 2,
+      "R": 40,
+      "L": 40,
+      "FL": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "DTG": {
+    "slides": {
+      "B": 2,
+      "F": 40,
+      "R": 40,
+      "L": 40,
+      "FL": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "TS": {
+    "slides": {
+      "F": 1,
+      "R": 1,
+      "B": 1,
+      "L": 1,
+      "FR": 40,
+      "FL": 1,
+      "BR": 1,
+      "BL": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "DT": {
+    "slides": {
+      "F": 1,
+      "R": 1,
+      "B": 1,
+      "L": 1,
+      "FR": 40,
+      "FL": 1,
+      "BR": 40,
+      "BL": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "IC": {
+    "slides": {
+      "F": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "WF": {
+    "slides": {
+      "F": 40,
+      "B": 40,
+      "FR": 40,
+      "FL": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "RVC": {
+    "slides": {
+      "F": 40,
+      "B": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "FEL": {
+    "slides": {
+      "FR": 2,
+      "FL": 2,
+      "BR": 2,
+      "BL": 2,
+      "F": 2,
+      "R": 2,
+      "B": 2,
+      "L": 2
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "EK": {
+    "slides": {
+      "F": 2,
+      "R": 2,
+      "B": 2,
+      "L": 2,
+      "FR": 40,
+      "FL": 40,
+      "BR": 40,
+      "BL": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "WE": {
+    "slides": {
+      "FR": 2,
+      "FL": 2,
+      "BR": 2,
+      "BL": 2,
+      "F": 2,
+      "R": 2,
+      "B": 2,
+      "L": 2
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "TD": {
+    "slides": {
+      "FR": 5,
+      "FL": 5,
+      "R": 1,
+      "B": 1,
+      "L": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "GD": {
+    "slides": {
+      "F": 3,
+      "R": 3,
+      "B": 3,
+      "L": 3,
+      "FR": 40,
+      "FL": 40,
+      "BR": 40,
+      "BL": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "FSW": {
+    "slides": {
+      "B": 1,
+      "FR": 40,
+      "FL": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "FWO": {
+    "slides": {
+      "FR": 3,
+      "FL": 3,
+      "BR": 3,
+      "BL": 3,
+      "F": 2,
+      "R": 2,
+      "L": 2
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "F": {
+    "slides": {
+      "FR": 40,
+      "FL": 40,
+      "BR": 40,
+      "BL": 40,
+      "B": 2,
+      "R": 3,
+      "L": 3,
+      "F": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "GDR": {
+    "slides": {
+      "FR": 40,
+      "FL": 40,
+      "BR": 40,
+      "BL": 40,
+      "F": 3,
+      "B": 3
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "FOD": {
+    "slides": {
+      "F": 3,
+      "R": 3,
+      "L": 3,
+      "FR": 40,
+      "FL": 40,
+      "B": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "TR": {
+    "slides": {
+      "R": 4,
+      "B": 4,
+      "L": 4,
+      "FR": 40,
+      "FL": 40,
+      "F": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "MS": {
+    "slides": {
+      "FR": 3,
+      "FL": 3,
+      "F": 1,
+      "R": 2,
+      "L": 2,
+      "B": 4
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "GS": {
+    "slides": {
+      "F": 40,
+      "R": 40,
+      "B": 40,
+      "L": 40,
+      "BR": 2,
+      "BL": 2
+    },
+    "jumps": [
+      [
+        2,
+        2
+      ],
+      [
+        -2,
+        2
+      ]
+    ],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "RP": {
+    "slides": {
+      "F": 40,
+      "R": 1,
+      "B": 40,
+      "L": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "FL": {
+    "slides": {
+      "FR": 40,
+      "FL": 40,
+      "BR": 40,
+      "BL": 40,
+      "F": 40,
+      "B": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "RSR": {
+    "slides": {
+      "F": 40,
+      "R": 1,
+      "B": 40,
+      "L": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "FSR": {
+    "slides": {
+      "F": 40,
+      "B": 40,
+      "BR": 40,
+      "BL": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "SSP": {
+    "slides": {
+      "B": 1,
+      "F": 3,
+      "R": 40,
+      "L": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "GSH": {
+    "slides": {
+      "F": 40,
+      "R": 40,
+      "B": 40,
+      "L": 40,
+      "BR": 2,
+      "BL": 2,
+      "FR": 5,
+      "FL": 5
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "RTG": {
+    "slides": {
+      "F": 40,
+      "B": 40,
+      "R": 2,
+      "L": 2
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "FT": {
+    "slides": {
+      "FR": 40,
+      "FL": 40,
+      "BR": 40,
+      "BL": 40,
+      "R": 40,
+      "B": 40,
+      "L": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "RBE": {
+    "slides": {
+      "F": 40,
+      "B": 40,
+      "R": 2,
+      "L": 2
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "FBE": {
+    "slides": {
+      "FR": 40,
+      "FL": 40,
+      "BR": 40,
+      "BL": 40,
+      "F": 40,
+      "B": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "NS": {
+    "slides": {
+      "FR": 1,
+      "FL": 1,
+      "B": 1,
+      "R": 3,
+      "L": 3
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "HT": {
+    "slides": {
+      "FR": 4,
+      "FL": 4,
+      "BR": 4,
+      "BL": 4,
+      "F": 4,
+      "R": 4,
+      "B": 4,
+      "L": 4
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "BD": {
+    "slides": {
+      "FR": 3,
+      "FL": 3,
+      "R": 1,
+      "B": 1,
+      "L": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "GOG": {
+    "slides": {
+      "F": 3,
+      "R": 3,
+      "B": 3,
+      "L": 3
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "SWR": {
+    "slides": {
+      "FR": 3,
+      "FL": 3,
+      "BR": 3,
+      "BL": 3
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "SVG": {
+    "slides": {
+      "FR": 1,
+      "FL": 1,
+      "BR": 1,
+      "BL": 1,
+      "F": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "VM": {
+    "slides": {
+      "F": 40,
+      "R": 1,
+      "B": 40,
+      "L": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "DE": {
+    "slides": {
+      "F": 1,
+      "R": 1,
+      "L": 1,
+      "FR": 1,
+      "FL": 1,
+      "BR": 1,
+      "BL": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "NK": {
+    "slides": {
+      "F": 1,
+      "R": 1,
+      "L": 1,
+      "FR": 1,
+      "FL": 1,
+      "BR": 1,
+      "BL": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "FST": {
+    "slides": {
+      "FR": 3,
+      "FL": 3,
+      "BR": 3,
+      "BL": 3,
+      "F": 40,
+      "R": 40,
+      "B": 40,
+      "L": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "GCH": {
+    "slides": {
+      "FR": 1,
+      "FL": 1,
+      "BR": 1,
+      "BL": 1,
+      "R": 2,
+      "L": 2,
+      "F": 40,
+      "B": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "PP": {
+    "slides": {
+      "BR": 2,
+      "BL": 2,
+      "FR": 3,
+      "FL": 3,
+      "R": 5,
+      "L": 5,
+      "F": 40,
+      "B": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "SD": {
+    "slides": {
+      "F": 40,
+      "R": 40,
+      "L": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "RUD": {
+    "slides": {
+      "FR": 40,
+      "FL": 40,
+      "BR": 40,
+      "BL": 40,
+      "F": 40,
+      "R": 40,
+      "L": 40,
+      "B": 5
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "RUS": {
+    "slides": {
+      "B": 2,
+      "R": 40,
+      "L": 40,
+      "FR": 40,
+      "FL": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "FSG": {
+    "slides": {
+      "FR": 40,
+      "FL": 40,
+      "BR": 40,
+      "BL": 40,
+      "F": 40,
+      "R": 40,
+      "B": 40,
+      "L": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "RW": {
+    "slides": {
+      "F": 1,
+      "FR": 40,
+      "FL": 40,
+      "R": 40,
+      "L": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "FW": {
+    "slides": {
+      "FR": 40,
+      "FL": 40,
+      "F": 40,
+      "R": 40,
+      "L": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "AG": {
+    "slides": {
+      "FR": 40,
+      "FL": 40,
+      "BR": 40,
+      "BL": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "RAD": {
+    "slides": {
+      "F": 3,
+      "R": 2,
+      "L": 2,
+      "BR": 2,
+      "BL": 2,
+      "B": 40,
+      "FR": 40,
+      "FL": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": [
+      [
+        {
+          "jumps": [
+            [
+              2,
+              2
+            ]
+          ],
+          "slides": {},
+          "canContinueAfterCapture": false
+        },
+        {
+          "jumps": [],
+          "slides": {
+            "FR": 40
+          }
+        }
+      ],
+      [
+        {
+          "jumps": [
+            [
+              -2,
+              2
+            ]
+          ],
+          "slides": {},
+          "canContinueAfterCapture": false
+        },
+        {
+          "jumps": [],
+          "slides": {
+            "FL": 40
+          }
+        }
+      ]
+    ]
+  },
+  "FLG": {
+    "slides": {
+      "F": 40,
+      "R": 40,
+      "B": 40,
+      "L": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "FCR": {
+    "slides": {
+      "BR": 2,
+      "BL": 2,
+      "FR": 3,
+      "FL": 3,
+      "F": 40,
+      "R": 40,
+      "B": 40,
+      "L": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "RIT": {
+    "slides": {
+      "FR": 1,
+      "FL": 40,
+      "BR": 1,
+      "BL": 40,
+      "L": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "LTG": {
+    "slides": {
+      "FR": 40,
+      "FL": 1,
+      "BR": 40,
+      "BL": 1,
+      "R": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "RDR": {
+    "slides": {
+      "R": 2,
+      "FL": 40,
+      "BL": 40,
+      "L": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "BDR": {
+    "slides": {
+      "R": 2,
+      "L": 2,
+      "F": 40,
+      "B": 40,
+      "FR": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "LDR": {
+    "slides": {
+      "L": 2,
+      "FR": 40,
+      "BR": 40,
+      "R": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "VSP": {
+    "slides": {
+      "F": 1,
+      "R": 1,
+      "B": 1,
+      "L": 1,
+      "FR": 1,
+      "FL": 40,
+      "BR": 40,
+      "BL": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "BB": {
+    "slides": {
+      "FR": 40,
+      "FL": 40,
+      "BR": 40,
+      "BL": 40,
+      "B": 2,
+      "R": 3,
+      "L": 3,
+      "F": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "WID": {
+    "slides": {
+      "FR": 40,
+      "FL": 40,
+      "BR": 40,
+      "BL": 1,
+      "R": 40,
+      "L": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "FRD": {
+    "slides": {
+      "FR": 40,
+      "FL": 40,
+      "BR": 40,
+      "BL": 40,
+      "R": 40,
+      "B": 40,
+      "L": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "FP": {
+    "slides": {
+      "FR": 40,
+      "FL": 40,
+      "BR": 1,
+      "BL": 1,
+      "R": 2,
+      "L": 2,
+      "F": 40,
+      "B": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "FDG": {
+    "slides": {
+      "R": 2,
+      "L": 2,
+      "BR": 2,
+      "BL": 2,
+      "F": 40,
+      "B": 40,
+      "FR": 40,
+      "FL": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "RBI": {
+    "slides": {
+      "FR": 1,
+      "FL": 1,
+      "BR": 1,
+      "BL": 1,
+      "R": 1,
+      "L": 1,
+      "F": 2
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "OK": {
+    "slides": {
+      "FR": 2,
+      "FL": 2,
+      "BR": 2,
+      "BL": 2,
+      "R": 1,
+      "L": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "PCK": {
+    "slides": {
+      "BR": 2,
+      "BL": 2,
+      "FR": 40,
+      "FL": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": [
+      [
+        {
+          "jumps": [],
+          "slides": {
+            "FR": 40
+          },
+          "canContinueAfterCapture": false
+        },
+        {
+          "jumps": [],
+          "slides": {
+            "FL": 40,
+            "BR": 40
+          }
+        }
+      ],
+      [
+        {
+          "jumps": [],
+          "slides": {
+            "FL": 40
+          },
+          "canContinueAfterCapture": false
+        },
+        {
+          "jumps": [],
+          "slides": {
+            "FR": 40,
+            "BL": 40
+          }
+        }
+      ]
+    ]
+  },
+  "WD": {
+    "slides": {
+      "F": 40,
+      "R": 40,
+      "B": 40,
+      "L": 40,
+      "FR": 2,
+      "FL": 2,
+      "BR": 4,
+      "BL": 4
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "PHM": {
+    "slides": {
+      "FR": 40,
+      "FL": 40,
+      "BR": 40,
+      "BL": 40,
+      "F": 40,
+      "B": 40,
+      "R": 3,
+      "L": 3
+    },
+    "jumps": [
+      [
+        3,
+        3
+      ],
+      [
+        -3,
+        3
+      ]
+    ],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "FDR": {
+    "slides": {
+      "F": 40,
+      "R": 40,
+      "B": 40,
+      "L": 40,
+      "BR": 2,
+      "BL": 2,
+      "FR": 4,
+      "FL": 4
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "KM": {
+    "slides": {
+      "FR": 40,
+      "FL": 40,
+      "BR": 40,
+      "BL": 40,
+      "F": 40,
+      "B": 40,
+      "R": 3,
+      "L": 3
+    },
+    "jumps": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        -3
+      ]
+    ],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "COG": {
+    "slides": {
+      "F": 1,
+      "B": 1,
+      "FR": 1,
+      "FL": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "SM": {
+    "slides": {
+      "F": 1,
+      "R": 40,
+      "B": 1,
+      "L": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "SVC": {
+    "slides": {
+      "BR": 1,
+      "BL": 1,
+      "FR": 2,
+      "FL": 2,
+      "F": 40,
+      "B": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "GW": {
+    "slides": {
+      "FR": 1,
+      "FL": 1,
+      "BR": 1,
+      "BL": 1,
+      "R": 3,
+      "L": 3,
+      "F": 40,
+      "B": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "VB": {
+    "slides": {
+      "B": 1,
+      "R": 2,
+      "L": 2,
+      "F": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "CH": {
+    "slides": {},
+    "jumps": [
+      [
+        1,
+        2
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "SS": {
+    "slides": {
+      "B": 1,
+      "F": 2,
+      "R": 40,
+      "L": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "PIG": {
+    "slides": {
+      "B": 2,
+      "FR": 4,
+      "FL": 4
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "FPI": {
+    "slides": {
+      "FR": 40,
+      "FL": 40,
+      "BR": 1,
+      "BL": 1,
+      "R": 2,
+      "L": 2,
+      "F": 40,
+      "B": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "CG": {
+    "slides": {
+      "BR": 1,
+      "BL": 1,
+      "F": 4
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "FRC": {
+    "slides": {
+      "R": 2,
+      "L": 2,
+      "BR": 2,
+      "BL": 2,
+      "F": 40,
+      "B": 40,
+      "FR": 40,
+      "FL": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "PG": {
+    "slides": {
+      "BR": 1,
+      "BL": 1,
+      "F": 4
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "HG": {
+    "slides": {
+      "FR": 1,
+      "FL": 1,
+      "B": 1,
+      "F": 3
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "FH": {
+    "slides": {
+      "FR": 40,
+      "FL": 40,
+      "BR": 1,
+      "BL": 1,
+      "R": 2,
+      "L": 2,
+      "F": 40,
+      "B": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "OG": {
+    "slides": {
+      "FR": 1,
+      "FL": 1,
+      "B": 1,
+      "F": 3
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "FRO": {
+    "slides": {
+      "FR": 40,
+      "FL": 40,
+      "BR": 1,
+      "BL": 1,
+      "R": 2,
+      "L": 2,
+      "F": 40,
+      "B": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "SBO": {
+    "slides": {
+      "F": 1,
+      "R": 40,
+      "B": 1,
+      "L": 40,
+      "FR": 1,
+      "FL": 1,
+      "BR": 1,
+      "BL": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "FBO": {
+    "slides": {
+      "F": 40,
+      "R": 40,
+      "B": 1,
+      "L": 40,
+      "FR": 40,
+      "FL": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "SR": {
+    "slides": {
+      "FR": 2,
+      "FL": 2,
+      "BR": 40,
+      "BL": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "GOS": {
+    "slides": {
+      "FR": 40,
+      "FL": 40,
+      "BR": 2,
+      "BL": 2
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "L": {
+    "slides": {
+      "F": 1,
+      "R": 1,
+      "B": 1,
+      "L": 1,
+      "FR": 1,
+      "FL": 1,
+      "BR": 1,
+      "BL": 1
+    },
+    "jumps": [
+      [
+        2,
+        0
+      ],
+      [
+        -2,
+        0
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        -2
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        -2
+      ],
+      [
+        -2,
+        2
+      ],
+      [
+        -2,
+        -2
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        -1
+      ],
+      [
+        -2,
+        1
+      ],
+      [
+        -2,
+        -1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        -2
+      ],
+      [
+        -1,
+        2
+      ],
+      [
+        -1,
+        -2
+      ]
+    ],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": [
+      [
+        {
+          "jumps": [],
+          "slides": {
+            "F": 1,
+            "R": 1,
+            "B": 1,
+            "L": 1,
+            "FR": 1,
+            "FL": 1,
+            "BR": 1,
+            "BL": 1
+          },
+          "canContinueAfterCapture": true
+        },
+        {
+          "jumps": [],
+          "slides": {
+            "F": 1,
+            "R": 1,
+            "B": 1,
+            "L": 1,
+            "FR": 1,
+            "FL": 1,
+            "BR": 1,
+            "BL": 1
+          }
+        }
+      ]
+    ]
+  },
+  "FFI": {
+    "slides": {
+      "FR": 3,
+      "FL": 3,
+      "BR": 3,
+      "BL": 3,
+      "F": 3,
+      "R": 3,
+      "B": 3,
+      "L": 3
+    },
+    "jumps": [
+      [
+        2,
+        0
+      ],
+      [
+        -2,
+        0
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        -2
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        -2
+      ],
+      [
+        -2,
+        2
+      ],
+      [
+        -2,
+        -2
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        -1
+      ],
+      [
+        -2,
+        1
+      ],
+      [
+        -2,
+        -1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        -2
+      ],
+      [
+        -1,
+        2
+      ],
+      [
+        -1,
+        -2
+      ]
+    ],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": [
+      [
+        {
+          "jumps": [],
+          "slides": {
+            "F": 1,
+            "R": 1,
+            "B": 1,
+            "L": 1,
+            "FR": 1,
+            "FL": 1,
+            "BR": 1,
+            "BL": 1
+          },
+          "canContinueAfterCapture": true
+        },
+        {
+          "jumps": [],
+          "slides": {
+            "F": 1,
+            "R": 1,
+            "B": 1,
+            "L": 1,
+            "FR": 1,
+            "FL": 1,
+            "BR": 1,
+            "BL": 1
+          }
+        }
+      ]
+    ]
+  },
+  "FWC": {
+    "slides": {
+      "FR": 3,
+      "FL": 3,
+      "BR": 3,
+      "BL": 3,
+      "F": 3,
+      "R": 3,
+      "L": 3
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "FID": {
+    "slides": {
+      "F": 2,
+      "R": 2,
+      "B": 2,
+      "L": 2,
+      "FR": 40,
+      "FL": 40,
+      "BR": 40,
+      "BL": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "WDM": {
+    "slides": {
+      "R": 2,
+      "L": 2,
+      "BR": 2,
+      "BL": 2,
+      "F": 40,
+      "B": 40,
+      "FR": 40,
+      "FL": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "SP": {
+    "slides": {
+      "FR": 40,
+      "FL": 40,
+      "BR": 40,
+      "BL": 40,
+      "R": 5,
+      "L": 5
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "VG": {
+    "slides": {
+      "FR": 40,
+      "FL": 40,
+      "BR": 40,
+      "BL": 40
+    },
+    "jumps": [
+      [
+        2,
+        0
+      ],
+      [
+        -2,
+        0
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        -2
+      ]
+    ],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "SC": {
+    "slides": {
+      "FR": 1,
+      "FL": 1,
+      "R": 2,
+      "L": 2,
+      "F": 40,
+      "B": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "WH": {
+    "slides": {
+      "R": 2,
+      "L": 2,
+      "FR": 2,
+      "FL": 2,
+      "F": 40,
+      "B": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "CLE": {
+    "slides": {
+      "R": 1,
+      "L": 1,
+      "FR": 3,
+      "FL": 3,
+      "F": 40,
+      "B": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "SE": {
+    "slides": {
+      "FR": 40,
+      "FL": 40,
+      "BR": 40,
+      "BL": 40,
+      "F": 40,
+      "R": 40,
+      "B": 40,
+      "L": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "AM": {
+    "slides": {
+      "FR": 40,
+      "FL": 40,
+      "BR": 40,
+      "BL": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "DH": {
+    "slides": {
+      "F": 1,
+      "R": 1,
+      "B": 1,
+      "L": 1,
+      "FR": 40,
+      "FL": 40,
+      "BR": 40,
+      "BL": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "DK": {
+    "slides": {
+      "F": 40,
+      "R": 40,
+      "B": 40,
+      "L": 40,
+      "FR": 1,
+      "FL": 1,
+      "BR": 1,
+      "BL": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "SW": {
+    "slides": {
+      "FL": 1,
+      "BR": 1,
+      "R": 40,
+      "L": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "FLC": {
+    "slides": {
+      "B": 1,
+      "BR": 1,
+      "BL": 1
+    },
+    "jumps": [
+      [
+        3,
+        0
+      ],
+      [
+        -3,
+        0
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        -3,
+        3
+      ]
+    ],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "MH": {
+    "slides": {
+      "BR": 2,
+      "BL": 2,
+      "F": 40,
+      "R": 40,
+      "B": 40,
+      "L": 40,
+      "FR": 40,
+      "FL": 40
+    },
+    "jumps": [
+      [
+        0,
+        2
+      ]
+    ],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "HHW": {
+    "slides": {
+      "FR": 40,
+      "FL": 40,
+      "BR": 40,
+      "BL": 40,
+      "F": 40,
+      "R": 40,
+      "B": 40,
+      "L": 40
+    },
+    "jumps": [
+      [
+        0,
+        2
+      ]
+    ],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "VT": {
+    "slides": {
+      "F": 40,
+      "B": 2
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "S": {
+    "slides": {
+      "F": 40,
+      "R": 40,
+      "B": 40,
+      "L": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "CV": {
+    "slides": {
+      "F": 40,
+      "R": 40,
+      "B": 40,
+      "L": 40,
+      "FR": 40,
+      "FL": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "LS": {
+    "slides": {
+      "F": 40,
+      "R": 40,
+      "B": 40,
+      "L": 40,
+      "FR": 2,
+      "FL": 2,
+      "BR": 1,
+      "BL": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "CLD": {
+    "slides": {
+      "FR": 40,
+      "FL": 40,
+      "BR": 40,
+      "BL": 40,
+      "F": 1,
+      "R": 1,
+      "B": 40,
+      "L": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "CPC": {
+    "slides": {
+      "FR": 3,
+      "FL": 3,
+      "F": 40,
+      "B": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "CE": {
+    "slides": {
+      "F": 40,
+      "R": 1,
+      "B": 40,
+      "L": 1,
+      "FR": 1,
+      "FL": 1,
+      "BR": 1,
+      "BL": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "RC": {
+    "slides": {
+      "F": 40,
+      "R": 40,
+      "B": 40,
+      "L": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "CAC": {
+    "slides": {
+      "F": 40,
+      "R": 1,
+      "B": 40,
+      "L": 1,
+      "FR": 40,
+      "FL": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "RHS": {
+    "slides": {
+      "B": 1,
+      "FR": 40,
+      "FL": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "TGS": {
+    "slides": {
+      "B": 1,
+      "F": 2,
+      "FR": 40,
+      "FL": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "FIO": {
+    "slides": {
+      "F": 1,
+      "B": 1,
+      "FR": 40,
+      "FL": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "FLO": {
+    "slides": {
+      "FR": 40,
+      "FL": 40,
+      "BR": 40,
+      "BL": 40,
+      "F": 40,
+      "B": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "AD": {
+    "slides": {
+      "FR": 40,
+      "FL": 40,
+      "BR": 40,
+      "BL": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [
+      "F",
+      "B"
+    ],
+    "compoundMoves": []
+  },
+  "GBI": {
+    "slides": {
+      "BR": 3,
+      "BL": 3,
+      "R": 3,
+      "B": 40,
+      "L": 3,
+      "F": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [
+      "FL",
+      "FR"
+    ],
+    "compoundMoves": []
+  },
+  "FBI": {
+    "slides": {
+      "F": 40,
+      "R": 40,
+      "B": 40,
+      "L": 40,
+      "BR": 3,
+      "BL": 3
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [
+      "FL",
+      "FR"
+    ],
+    "compoundMoves": []
+  },
+  "DS": {
+    "slides": {
+      "F": 1,
+      "R": 1,
+      "B": 1,
+      "L": 1,
+      "FR": 1,
+      "BR": 1,
+      "BL": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "BS": {
+    "slides": {
+      "FR": 40,
+      "FL": 40,
+      "BR": 40,
+      "BL": 40,
+      "F": 40,
+      "R": 40,
+      "B": 40,
+      "L": 40
+    },
+    "jumps": [
+      [
+        2,
+        0
+      ],
+      [
+        -2,
+        0
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        -2
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        -2
+      ],
+      [
+        -2,
+        2
+      ],
+      [
+        -2,
+        -2
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        -1
+      ],
+      [
+        -2,
+        1
+      ],
+      [
+        -2,
+        -1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        -2
+      ],
+      [
+        -1,
+        2
+      ],
+      [
+        -1,
+        -2
+      ]
+    ],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": [
+      [
+        {
+          "jumps": [],
+          "slides": {
+            "F": 1,
+            "R": 1,
+            "B": 1,
+            "L": 1,
+            "FR": 1,
+            "FL": 1,
+            "BR": 1,
+            "BL": 1
+          },
+          "canContinueAfterCapture": true
+        },
+        {
+          "jumps": [],
+          "slides": {
+            "F": 1,
+            "R": 1,
+            "B": 1,
+            "L": 1,
+            "FR": 1,
+            "FL": 1,
+            "BR": 1,
+            "BL": 1
+          }
+        }
+      ]
+    ]
+  },
+  "DV": {
+    "slides": {
+      "F": 1,
+      "R": 1,
+      "B": 1,
+      "L": 1,
+      "FL": 1,
+      "BR": 1,
+      "BL": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "KT": {
+    "slides": {},
+    "jumps": [],
+    "tripleSlashedArrowDirs": [
+      "F",
+      "FR",
+      "R",
+      "BR",
+      "B",
+      "BL",
+      "L",
+      "FL"
+    ],
+    "compoundMoves": []
+  },
+  "WC": {
+    "slides": {
+      "FL": 1,
+      "BR": 1,
+      "F": 40,
+      "B": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "WST": {
+    "slides": {
+      "FR": 2,
+      "FL": 2,
+      "F": 40,
+      "B": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "GF": {
+    "slides": {
+      "R": 2,
+      "L": 2,
+      "F": 40,
+      "B": 40,
+      "FR": 40,
+      "FL": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "LHD": {
+    "slides": {
+      "B": 1,
+      "F": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "LED": {
+    "slides": {
+      "B": 1,
+      "F": 40,
+      "BR": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "RHD": {
+    "slides": {
+      "B": 1,
+      "F": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "RID": {
+    "slides": {
+      "B": 1,
+      "F": 40,
+      "BL": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "PS": {
+    "slides": {
+      "F": 1,
+      "B": 1,
+      "R": 2,
+      "L": 2,
+      "FR": 1,
+      "FL": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "SQM": {
+    "slides": {
+      "F": 40,
+      "R": 40,
+      "B": 40,
+      "L": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "WO": {
+    "slides": {
+      "F": 2,
+      "B": 2,
+      "FR": 40,
+      "FL": 40,
+      "BR": 40,
+      "BL": 40,
+      "R": 40,
+      "L": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "GDE": {
+    "slides": {
+      "FR": 40,
+      "FL": 40,
+      "BR": 40,
+      "BL": 40,
+      "F": 40,
+      "R": 40,
+      "B": 40,
+      "L": 40
+    },
+    "jumps": [
+      [
+        3,
+        0
+      ],
+      [
+        -3,
+        0
+      ]
+    ],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "FIL": {
+    "slides": {
+      "F": 1,
+      "B": 1,
+      "FR": 1,
+      "FL": 1,
+      "BR": 1,
+      "BL": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "FIE": {
+    "slides": {
+      "FR": 2,
+      "FL": 2,
+      "BR": 2,
+      "BL": 2,
+      "F": 1,
+      "R": 1,
+      "L": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "FLD": {
+    "slides": {},
+    "jumps": [
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        -2
+      ],
+      [
+        -2,
+        2
+      ],
+      [
+        -2,
+        -2
+      ]
+    ],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "PSR": {
+    "slides": {
+      "F": 2,
+      "R": 2,
+      "L": 2,
+      "B": 1,
+      "FR": 1,
+      "FL": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "HM": {
+    "slides": {
+      "F": 40,
+      "R": 40,
+      "B": 40,
+      "L": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": [
+      [
+        {
+          "jumps": [],
+          "slides": {
+            "F": 40,
+            "B": 40
+          },
+          "canContinueAfterCapture": false
+        },
+        {
+          "jumps": [],
+          "slides": {
+            "R": 40,
+            "L": 40
+          }
+        }
+      ],
+      [
+        {
+          "jumps": [],
+          "slides": {
+            "R": 40,
+            "L": 40
+          },
+          "canContinueAfterCapture": false
+        },
+        {
+          "jumps": [],
+          "slides": {
+            "F": 40,
+            "B": 40
+          }
+        }
+      ]
+    ]
+  },
+  "FGO": {
+    "slides": {
+      "F": 1,
+      "B": 1,
+      "FR": 1,
+      "FL": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "SWW": {
+    "slides": {
+      "F": 1,
+      "R": 40,
+      "B": 1,
+      "L": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "SCR": {
+    "slides": {
+      "F": 1,
+      "BR": 1,
+      "BL": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "FHW": {
+    "slides": {
+      "FR": 40,
+      "FL": 40,
+      "BR": 40,
+      "BL": 40,
+      "F": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "BDG": {
+    "slides": {
+      "FR": 1,
+      "FL": 1,
+      "R": 1,
+      "B": 1,
+      "L": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "FIS": {
+    "slides": {
+      "FR": 1,
+      "FL": 1,
+      "BR": 1,
+      "BL": 1,
+      "F": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "WG": {
+    "slides": {
+      "FR": 3,
+      "FL": 3,
+      "F": 1,
+      "B": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "FG": {
+    "slides": {
+      "FR": 1,
+      "FL": 1,
+      "F": 3,
+      "B": 3
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "PH": {
+    "slides": {
+      "F": 1,
+      "R": 1,
+      "B": 1,
+      "L": 1
+    },
+    "jumps": [
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        -2
+      ],
+      [
+        -2,
+        2
+      ],
+      [
+        -2,
+        -2
+      ]
+    ],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "KR": {
+    "slides": {
+      "FR": 1,
+      "FL": 1,
+      "BR": 1,
+      "BL": 1,
+      "F": 1,
+      "B": 1
+    },
+    "jumps": [
+      [
+        2,
+        0
+      ],
+      [
+        -2,
+        0
+      ]
+    ],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "LT": {
+    "slides": {
+      "FR": 40,
+      "FL": 40,
+      "BR": 40,
+      "BL": 40,
+      "F": 40,
+      "B": 40,
+      "R": 2,
+      "L": 2
+    },
+    "jumps": [
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        -2
+      ]
+    ],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "TT": {
+    "slides": {
+      "FR": 40,
+      "FL": 40,
+      "BR": 40,
+      "BL": 40,
+      "F": 40,
+      "R": 40,
+      "B": 40,
+      "L": 40
+    },
+    "jumps": [
+      [
+        2,
+        0
+      ],
+      [
+        -2,
+        0
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        -2
+      ]
+    ],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "GT": {
+    "slides": {
+      "FR": 40,
+      "FL": 40,
+      "BR": 40,
+      "BL": 40,
+      "F": 40,
+      "B": 40,
+      "R": 3,
+      "L": 3
+    },
+    "jumps": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        -3
+      ]
+    ],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "ST": {
+    "slides": {
+      "FR": 40,
+      "FL": 40,
+      "BR": 40,
+      "BL": 40,
+      "F": 40,
+      "R": 40,
+      "B": 40,
+      "L": 40
+    },
+    "jumps": [
+      [
+        3,
+        0
+      ],
+      [
+        -3,
+        0
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        -3
+      ]
+    ],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "C": {
+    "slides": {
+      "FR": 40,
+      "FL": 40,
+      "BR": 40,
+      "BL": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": [
+      [
+        {
+          "jumps": [],
+          "slides": {
+            "FR": 40,
+            "BL": 40
+          },
+          "canContinueAfterCapture": false
+        },
+        {
+          "jumps": [],
+          "slides": {
+            "FL": 40,
+            "BR": 40
+          }
+        }
+      ],
+      [
+        {
+          "jumps": [],
+          "slides": {
+            "FL": 40,
+            "BR": 40
+          },
+          "canContinueAfterCapture": false
+        },
+        {
+          "jumps": [],
+          "slides": {
+            "FR": 40,
+            "BL": 40
+          }
+        }
+      ]
+    ]
+  },
+  "TC": {
+    "slides": {
+      "FR": 1,
+      "BL": 1,
+      "F": 40,
+      "B": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "RT": {
+    "slides": {
+      "F": 40,
+      "B": 40,
+      "R": 2,
+      "L": 2
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "VW": {
+    "slides": {
+      "R": 1,
+      "L": 1,
+      "B": 3,
+      "F": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "SO": {
+    "slides": {
+      "FR": 1,
+      "BL": 1,
+      "R": 40,
+      "L": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "DO": {
+    "slides": {
+      "F": 2,
+      "R": 2,
+      "B": 2,
+      "L": 2
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "FLH": {
+    "slides": {
+      "FR": 2,
+      "FL": 2,
+      "BR": 2,
+      "BL": 2
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "FB": {
+    "slides": {
+      "FR": 2,
+      "FL": 2,
+      "F": 1,
+      "R": 1,
+      "L": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "GBE": {
+    "slides": {
+      "F": 40,
+      "R": 1,
+      "B": 1,
+      "L": 1,
+      "FR": 40,
+      "FL": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "AB": {
+    "slides": {
+      "R": 1,
+      "L": 1,
+      "FR": 1,
+      "FL": 1,
+      "BR": 1,
+      "BL": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "EW": {
+    "slides": {
+      "FR": 1,
+      "FL": 1,
+      "F": 1,
+      "R": 1,
+      "L": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "PW": {
+    "slides": {
+      "F": 1,
+      "R": 1,
+      "B": 1,
+      "L": 1,
+      "FR": 1,
+      "FL": 1,
+      "BR": 1,
+      "BL": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "WIH": {
+    "slides": {
+      "FR": 1,
+      "FL": 1,
+      "B": 2,
+      "F": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "HH": {
+    "slides": {
+      "F": 40
+    },
+    "jumps": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        -2
+      ],
+      [
+        -1,
+        2
+      ],
+      [
+        -1,
+        -2
+      ]
+    ],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "FC": {
+    "slides": {
+      "R": 1,
+      "L": 1,
+      "FR": 1,
+      "FL": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "RHW": {
+    "slides": {
+      "FR": 1,
+      "FL": 1,
+      "R": 1,
+      "L": 1,
+      "F": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "OM": {
+    "slides": {
+      "FR": 1,
+      "FL": 1,
+      "BR": 1,
+      "BL": 1,
+      "B": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "MW": {
+    "slides": {
+      "FR": 40,
+      "FL": 40,
+      "BR": 40,
+      "BL": 40,
+      "B": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "HC": {
+    "slides": {
+      "FR": 1,
+      "FL": 1,
+      "R": 1,
+      "B": 1,
+      "L": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "WS": {
+    "slides": {
+      "FR": 40,
+      "FL": 40,
+      "R": 40,
+      "B": 40,
+      "L": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "NB": {
+    "slides": {
+      "F": 1,
+      "B": 1,
+      "R": 2,
+      "L": 2,
+      "FR": 1,
+      "FL": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "SB": {
+    "slides": {
+      "F": 1,
+      "B": 1,
+      "R": 2,
+      "L": 2,
+      "FR": 1,
+      "FL": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "WB": {
+    "slides": {
+      "R": 1,
+      "L": 1,
+      "F": 2,
+      "B": 2,
+      "FR": 1,
+      "FL": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "LD": {
+    "slides": {
+      "FR": 40,
+      "FL": 40,
+      "BR": 40,
+      "BL": 40,
+      "F": 40,
+      "R": 40,
+      "B": 40,
+      "L": 40
+    },
+    "jumps": [
+      [
+        3,
+        0
+      ],
+      [
+        -3,
+        0
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        -3
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        -3
+      ],
+      [
+        -3,
+        3
+      ],
+      [
+        -3,
+        -3
+      ]
+    ],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "EB": {
+    "slides": {
+      "R": 1,
+      "L": 1,
+      "F": 2,
+      "B": 2,
+      "FR": 1,
+      "FL": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "RSB": {
+    "slides": {
+      "F": 1,
+      "R": 1,
+      "L": 1,
+      "FR": 1,
+      "FL": 1,
+      "BR": 1,
+      "BL": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "FIW": {
+    "slides": {
+      "F": 1,
+      "R": 1,
+      "B": 1,
+      "L": 1,
+      "FR": 1,
+      "FL": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "BE": {
+    "slides": {
+      "F": 1,
+      "R": 1,
+      "B": 1,
+      "L": 1,
+      "FR": 1,
+      "FL": 1,
+      "BR": 1,
+      "BL": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "MC": {
+    "slides": {
+      "FR": 40,
+      "FL": 40,
+      "BR": 40,
+      "BL": 40,
+      "F": 40,
+      "R": 40,
+      "B": 40,
+      "L": 40
+    },
+    "jumps": [
+      [
+        2,
+        0
+      ],
+      [
+        -2,
+        0
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        -2
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        -2
+      ],
+      [
+        -2,
+        2
+      ],
+      [
+        -2,
+        -2
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        -3,
+        0
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        -3
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        -3
+      ],
+      [
+        -3,
+        3
+      ],
+      [
+        -3,
+        -3
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        -4,
+        0
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        -4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        -4
+      ],
+      [
+        -4,
+        4
+      ],
+      [
+        -4,
+        -4
+      ]
+    ],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": [
+      [
+        {
+          "jumps": [
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ]
+          ],
+          "slides": {},
+          "canContinueAfterCapture": false
+        },
+        {
+          "jumps": [],
+          "slides": {
+            "R": 40
+          }
+        }
+      ],
+      [
+        {
+          "jumps": [
+            [
+              -2,
+              0
+            ],
+            [
+              -3,
+              0
+            ],
+            [
+              -4,
+              0
+            ]
+          ],
+          "slides": {},
+          "canContinueAfterCapture": false
+        },
+        {
+          "jumps": [],
+          "slides": {
+            "L": 40
+          }
+        }
+      ],
+      [
+        {
+          "jumps": [
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              4
+            ]
+          ],
+          "slides": {},
+          "canContinueAfterCapture": false
+        },
+        {
+          "jumps": [],
+          "slides": {
+            "F": 40
+          }
+        }
+      ],
+      [
+        {
+          "jumps": [
+            [
+              0,
+              -2
+            ],
+            [
+              0,
+              -3
+            ],
+            [
+              0,
+              -4
+            ]
+          ],
+          "slides": {},
+          "canContinueAfterCapture": false
+        },
+        {
+          "jumps": [],
+          "slides": {
+            "B": 40
+          }
+        }
+      ],
+      [
+        {
+          "jumps": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "slides": {},
+          "canContinueAfterCapture": false
+        },
+        {
+          "jumps": [],
+          "slides": {
+            "FR": 40
+          }
+        }
+      ],
+      [
+        {
+          "jumps": [
+            [
+              2,
+              -2
+            ],
+            [
+              3,
+              -3
+            ],
+            [
+              4,
+              -4
+            ]
+          ],
+          "slides": {},
+          "canContinueAfterCapture": false
+        },
+        {
+          "jumps": [],
+          "slides": {
+            "BR": 40
+          }
+        }
+      ],
+      [
+        {
+          "jumps": [
+            [
+              -2,
+              2
+            ],
+            [
+              -3,
+              3
+            ],
+            [
+              -4,
+              4
+            ]
+          ],
+          "slides": {},
+          "canContinueAfterCapture": false
+        },
+        {
+          "jumps": [],
+          "slides": {
+            "FL": 40
+          }
+        }
+      ],
+      [
+        {
+          "jumps": [
+            [
+              -2,
+              -2
+            ],
+            [
+              -3,
+              -3
+            ],
+            [
+              -4,
+              -4
+            ]
+          ],
+          "slides": {},
+          "canContinueAfterCapture": false
+        },
+        {
+          "jumps": [],
+          "slides": {
+            "BL": 40
+          }
+        }
+      ]
+    ]
+  },
+  "CM": {
+    "slides": {
+      "R": 3,
+      "L": 3,
+      "BR": 3,
+      "BL": 3,
+      "F": 40,
+      "B": 40,
+      "FR": 40,
+      "FL": 40
+    },
+    "jumps": [
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        -2
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        -2,
+        2
+      ]
+    ],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "PM": {
+    "slides": {
+      "BR": 5,
+      "BL": 5,
+      "FR": 40,
+      "FL": 40,
+      "R": 5,
+      "L": 5,
+      "F": 40,
+      "B": 40
+    },
+    "jumps": [
+      [
+        3,
+        3
+      ],
+      [
+        -3,
+        3
+      ]
+    ],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "EC": {
+    "slides": {
+      "F": 40,
+      "R": 1,
+      "B": 40,
+      "L": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "RB": {
+    "slides": {
+      "R": 2,
+      "L": 2,
+      "BR": 2,
+      "BL": 2,
+      "F": 40,
+      "B": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "DSP": {
+    "slides": {
+      "F": 1,
+      "R": 1,
+      "B": 1,
+      "L": 1,
+      "FR": 1,
+      "FL": 40,
+      "BR": 40,
+      "BL": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "DD": {
+    "slides": {
+      "L": 2,
+      "F": 40,
+      "R": 40,
+      "B": 40,
+      "FR": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "EBG": {
+    "slides": {
+      "F": 2,
+      "R": 2,
+      "B": 2,
+      "L": 2
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "H": {
+    "slides": {
+      "R": 2,
+      "L": 2,
+      "F": 40,
+      "B": 40,
+      "FR": 40,
+      "FL": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "SWO": {
+    "slides": {
+      "F": 1,
+      "BR": 1,
+      "BL": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "CMK": {
+    "slides": {
+      "F": 1,
+      "B": 1,
+      "FR": 1,
+      "FL": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "CSW": {
+    "slides": {
+      "FR": 1,
+      "FL": 1,
+      "BR": 1,
+      "BL": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "GSW": {
+    "slides": {
+      "F": 40,
+      "R": 40,
+      "B": 40,
+      "L": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "BM": {
+    "slides": {
+      "R": 1,
+      "L": 1,
+      "FR": 1,
+      "FL": 1,
+      "BR": 1,
+      "BL": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "FLS": {
+    "slides": {
+      "F": 40,
+      "R": 1,
+      "B": 40,
+      "L": 1,
+      "FR": 1,
+      "FL": 1,
+      "BR": 1,
+      "BL": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "BT": {
+    "slides": {
+      "FR": 1,
+      "FL": 1,
+      "BR": 1,
+      "BL": 1,
+      "B": 1,
+      "R": 1,
+      "L": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "OC": {
+    "slides": {
+      "F": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "PO": {
+    "slides": {
+      "FR": 1,
+      "FL": 1,
+      "BR": 1,
+      "BL": 1,
+      "F": 40,
+      "B": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "SF": {
+    "slides": {
+      "FR": 1,
+      "FL": 1,
+      "BR": 1,
+      "BL": 1,
+      "R": 40,
+      "L": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "BBE": {
+    "slides": {
+      "R": 1,
+      "L": 1,
+      "FR": 1,
+      "FL": 1,
+      "BR": 1,
+      "BL": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "OR": {
+    "slides": {
+      "F": 1,
+      "BR": 1,
+      "BL": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "MB": {
+    "slides": {
+      "F": 40,
+      "B": 40,
+      "FR": 40,
+      "FL": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "STC": {
+    "slides": {
+      "F": 40,
+      "R": 40,
+      "B": 40,
+      "L": 40,
+      "FR": 40,
+      "FL": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "CS": {
+    "slides": {
+      "F": 1,
+      "B": 1,
+      "BR": 1,
+      "BL": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "CD": {
+    "slides": {
+      "F": 40,
+      "B": 40,
+      "BR": 40,
+      "BL": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "RD": {
+    "slides": {
+      "F": 1,
+      "R": 1,
+      "B": 1,
+      "L": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "FE": {
+    "slides": {
+      "FR": 40,
+      "FL": 40,
+      "BR": 40,
+      "BL": 40,
+      "F": 40,
+      "R": 40,
+      "B": 40,
+      "L": 40
+    },
+    "jumps": [
+      [
+        2,
+        0
+      ],
+      [
+        -2,
+        0
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        -2
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        -2
+      ],
+      [
+        -2,
+        2
+      ],
+      [
+        -2,
+        -2
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        -3,
+        0
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        -3
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        -3
+      ],
+      [
+        -3,
+        3
+      ],
+      [
+        -3,
+        -3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        -4,
+        4
+      ]
+    ],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": [
+      [
+        {
+          "jumps": [],
+          "slides": {
+            "F": 1
+          },
+          "canContinueAfterCapture": true
+        },
+        {
+          "jumps": [],
+          "slides": {
+            "B": 1
+          }
+        }
+      ],
+      [
+        {
+          "jumps": [],
+          "slides": {
+            "R": 1
+          },
+          "canContinueAfterCapture": true
+        },
+        {
+          "jumps": [],
+          "slides": {
+            "L": 1
+          }
+        }
+      ],
+      [
+        {
+          "jumps": [],
+          "slides": {
+            "B": 1
+          },
+          "canContinueAfterCapture": true
+        },
+        {
+          "jumps": [],
+          "slides": {
+            "F": 1
+          }
+        }
+      ],
+      [
+        {
+          "jumps": [],
+          "slides": {
+            "L": 1
+          },
+          "canContinueAfterCapture": true
+        },
+        {
+          "jumps": [],
+          "slides": {
+            "R": 1
+          }
+        }
+      ],
+      [
+        {
+          "jumps": [],
+          "slides": {
+            "FR": 1
+          },
+          "canContinueAfterCapture": true
+        },
+        {
+          "jumps": [],
+          "slides": {
+            "BL": 1
+          }
+        }
+      ],
+      [
+        {
+          "jumps": [],
+          "slides": {
+            "FL": 1
+          },
+          "canContinueAfterCapture": true
+        },
+        {
+          "jumps": [],
+          "slides": {
+            "BR": 1
+          }
+        }
+      ],
+      [
+        {
+          "jumps": [],
+          "slides": {
+            "BR": 1
+          },
+          "canContinueAfterCapture": true
+        },
+        {
+          "jumps": [],
+          "slides": {
+            "FL": 1
+          }
+        }
+      ],
+      [
+        {
+          "jumps": [],
+          "slides": {
+            "BL": 1
+          },
+          "canContinueAfterCapture": true
+        },
+        {
+          "jumps": [],
+          "slides": {
+            "FR": 1
+          }
+        }
+      ],
+      [
+        {
+          "jumps": [
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ]
+          ],
+          "slides": {},
+          "canContinueAfterCapture": false
+        },
+        {
+          "jumps": [],
+          "slides": {
+            "R": 40
+          }
+        }
+      ],
+      [
+        {
+          "jumps": [
+            [
+              -2,
+              0
+            ],
+            [
+              -3,
+              0
+            ]
+          ],
+          "slides": {},
+          "canContinueAfterCapture": false
+        },
+        {
+          "jumps": [],
+          "slides": {
+            "L": 40
+          }
+        }
+      ],
+      [
+        {
+          "jumps": [
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "slides": {},
+          "canContinueAfterCapture": false
+        },
+        {
+          "jumps": [],
+          "slides": {
+            "F": 40
+          }
+        }
+      ],
+      [
+        {
+          "jumps": [
+            [
+              0,
+              -2
+            ],
+            [
+              0,
+              -3
+            ]
+          ],
+          "slides": {},
+          "canContinueAfterCapture": false
+        },
+        {
+          "jumps": [],
+          "slides": {
+            "B": 40
+          }
+        }
+      ],
+      [
+        {
+          "jumps": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "slides": {},
+          "canContinueAfterCapture": false
+        },
+        {
+          "jumps": [],
+          "slides": {
+            "FR": 40
+          }
+        }
+      ],
+      [
+        {
+          "jumps": [
+            [
+              2,
+              -2
+            ],
+            [
+              3,
+              -3
+            ]
+          ],
+          "slides": {},
+          "canContinueAfterCapture": false
+        },
+        {
+          "jumps": [],
+          "slides": {
+            "BR": 40
+          }
+        }
+      ],
+      [
+        {
+          "jumps": [
+            [
+              -2,
+              2
+            ],
+            [
+              -3,
+              3
+            ],
+            [
+              -4,
+              4
+            ]
+          ],
+          "slides": {},
+          "canContinueAfterCapture": false
+        },
+        {
+          "jumps": [],
+          "slides": {
+            "FL": 40
+          }
+        }
+      ],
+      [
+        {
+          "jumps": [
+            [
+              -2,
+              -2
+            ],
+            [
+              -3,
+              -3
+            ]
+          ],
+          "slides": {},
+          "canContinueAfterCapture": false
+        },
+        {
+          "jumps": [],
+          "slides": {
+            "BL": 40
+          }
+        }
+      ]
+    ]
+  },
+  "LH": {
+    "slides": {
+      "F": 1,
+      "R": 1,
+      "B": 1,
+      "L": 1,
+      "FR": 40,
+      "FL": 40,
+      "BR": 40,
+      "BL": 40
+    },
+    "jumps": [
+      [
+        2,
+        0
+      ],
+      [
+        -2,
+        0
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        -2
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        -2
+      ],
+      [
+        -2,
+        2
+      ],
+      [
+        -2,
+        -2
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        -1
+      ],
+      [
+        -2,
+        1
+      ],
+      [
+        -2,
+        -1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        -2
+      ],
+      [
+        -1,
+        2
+      ],
+      [
+        -1,
+        -2
+      ]
+    ],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": [
+      [
+        {
+          "jumps": [],
+          "slides": {
+            "F": 1,
+            "R": 1,
+            "B": 1,
+            "L": 1,
+            "FR": 1,
+            "FL": 1,
+            "BR": 1,
+            "BL": 1
+          },
+          "canContinueAfterCapture": true
+        },
+        {
+          "jumps": [],
+          "slides": {
+            "F": 1,
+            "R": 1,
+            "B": 1,
+            "L": 1,
+            "FR": 1,
+            "FL": 1,
+            "BR": 1,
+            "BL": 1
+          }
+        }
+      ]
+    ]
+  },
+  "CHS": {
+    "slides": {
+      "R": 2,
+      "L": 2,
+      "FR": 40,
+      "FL": 40,
+      "BR": 40,
+      "BL": 40,
+      "F": 40,
+      "B": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "HTK": {
+    "slides": {
+      "FR": 40,
+      "FL": 40,
+      "BR": 40,
+      "BL": 40,
+      "F": 40,
+      "R": 40,
+      "B": 40,
+      "L": 40
+    },
+    "jumps": [
+      [
+        2,
+        0
+      ],
+      [
+        -2,
+        0
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        -2
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        -2
+      ],
+      [
+        -2,
+        2
+      ],
+      [
+        -2,
+        -2
+      ]
+    ],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": [
+      [
+        {
+          "jumps": [
+            [
+              2,
+              0
+            ]
+          ],
+          "slides": {},
+          "canContinueAfterCapture": false
+        },
+        {
+          "jumps": [],
+          "slides": {
+            "R": 40
+          }
+        }
+      ],
+      [
+        {
+          "jumps": [
+            [
+              -2,
+              0
+            ]
+          ],
+          "slides": {},
+          "canContinueAfterCapture": false
+        },
+        {
+          "jumps": [],
+          "slides": {
+            "L": 40
+          }
+        }
+      ],
+      [
+        {
+          "jumps": [
+            [
+              0,
+              2
+            ]
+          ],
+          "slides": {},
+          "canContinueAfterCapture": false
+        },
+        {
+          "jumps": [],
+          "slides": {
+            "F": 40
+          }
+        }
+      ],
+      [
+        {
+          "jumps": [
+            [
+              0,
+              -2
+            ]
+          ],
+          "slides": {},
+          "canContinueAfterCapture": false
+        },
+        {
+          "jumps": [],
+          "slides": {
+            "B": 40
+          }
+        }
+      ],
+      [
+        {
+          "jumps": [
+            [
+              2,
+              2
+            ]
+          ],
+          "slides": {},
+          "canContinueAfterCapture": false
+        },
+        {
+          "jumps": [],
+          "slides": {
+            "FR": 40
+          }
+        }
+      ],
+      [
+        {
+          "jumps": [
+            [
+              2,
+              -2
+            ]
+          ],
+          "slides": {},
+          "canContinueAfterCapture": false
+        },
+        {
+          "jumps": [],
+          "slides": {
+            "BR": 40
+          }
+        }
+      ],
+      [
+        {
+          "jumps": [
+            [
+              -2,
+              2
+            ]
+          ],
+          "slides": {},
+          "canContinueAfterCapture": false
+        },
+        {
+          "jumps": [],
+          "slides": {
+            "FL": 40
+          }
+        }
+      ],
+      [
+        {
+          "jumps": [
+            [
+              -2,
+              -2
+            ]
+          ],
+          "slides": {},
+          "canContinueAfterCapture": false
+        },
+        {
+          "jumps": [],
+          "slides": {
+            "BL": 40
+          }
+        }
+      ]
+    ]
+  },
+  "VS": {
+    "slides": {
+      "B": 1,
+      "R": 2,
+      "L": 2,
+      "F": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "WIG": {
+    "slides": {
+      "FR": 1,
+      "FL": 1,
+      "B": 1,
+      "F": 3
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "FWI": {
+    "slides": {
+      "FR": 40,
+      "FL": 40,
+      "BR": 40,
+      "BL": 40,
+      "F": 40,
+      "B": 40,
+      "R": 1,
+      "L": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "RG": {
+    "slides": {
+      "FR": 1,
+      "FL": 1,
+      "B": 1,
+      "F": 3
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "HR": {
+    "slides": {
+      "F": 1,
+      "R": 40,
+      "B": 1,
+      "L": 40,
+      "FR": 40,
+      "FL": 40,
+      "BR": 40,
+      "BL": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "MG": {
+    "slides": {
+      "FR": 3,
+      "FL": 3,
+      "F": 1,
+      "B": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "MT": {
+    "slides": {
+      "FR": 40,
+      "FL": 40,
+      "BR": 40,
+      "BL": 40,
+      "F": 5,
+      "R": 5,
+      "L": 5
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "GST": {
+    "slides": {
+      "F": 40,
+      "R": 40,
+      "B": 40,
+      "L": 40,
+      "BR": 3,
+      "BL": 3,
+      "FR": 40,
+      "FL": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "HS": {
+    "slides": {
+      "B": 1,
+      "R": 3,
+      "L": 3,
+      "FR": 40,
+      "FL": 40,
+      "F": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "WOG": {
+    "slides": {
+      "FR": 2,
+      "FL": 2
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "OS": {
+    "slides": {
+      "B": 1,
+      "R": 3,
+      "L": 3,
+      "FR": 40,
+      "FL": 40,
+      "F": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "RO": {
+    "slides": {
+      "B": 2,
+      "F": 40,
+      "R": 40,
+      "L": 40,
+      "FR": 40,
+      "FL": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "EG": {
+    "slides": {
+      "F": 1,
+      "B": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "BOS": {
+    "slides": {
+      "B": 1,
+      "R": 2,
+      "L": 2,
+      "FR": 40,
+      "FL": 40,
+      "F": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "RBO": {
+    "slides": {
+      "F": 40,
+      "R": 1,
+      "B": 40,
+      "L": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "SG": {
+    "slides": {
+      "FR": 1,
+      "FL": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "LPS": {
+    "slides": {
+      "B": 1,
+      "R": 2,
+      "L": 2,
+      "FR": 40,
+      "FL": 40,
+      "F": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "RL": {
+    "slides": {
+      "FR": 40,
+      "FL": 40,
+      "F": 40,
+      "R": 40,
+      "L": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "TG": {
+    "slides": {
+      "B": 1,
+      "FR": 1,
+      "FL": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "BES": {
+    "slides": {
+      "B": 1,
+      "R": 2,
+      "L": 2,
+      "FR": 40,
+      "FL": 40,
+      "F": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "STB": {
+    "slides": {
+      "B": 2,
+      "FR": 40,
+      "FL": 40,
+      "BR": 40,
+      "BL": 40,
+      "F": 40,
+      "R": 40,
+      "L": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "IG": {
+    "slides": {
+      "F": 1,
+      "FR": 1,
+      "FL": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "GM": {
+    "slides": {
+      "BR": 5,
+      "BL": 5,
+      "R": 5,
+      "L": 5,
+      "FR": 40,
+      "FL": 40,
+      "F": 40,
+      "B": 40
+    },
+    "jumps": [
+      [
+        3,
+        3
+      ],
+      [
+        -3,
+        3
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "RCH": {
+    "slides": {
+      "R": 1,
+      "F": 40,
+      "FL": 40,
+      "BR": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "RIC": {
+    "slides": {
+      "R": 1,
+      "BR": 40,
+      "BL": 40,
+      "FL": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "LC": {
+    "slides": {
+      "L": 1,
+      "F": 40,
+      "FR": 40,
+      "BL": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "LIC": {
+    "slides": {
+      "L": 1,
+      "BR": 40,
+      "BL": 40,
+      "FR": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "SMK": {
+    "slides": {
+      "B": 1,
+      "FR": 1,
+      "FL": 1,
+      "R": 40,
+      "L": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "FO": {
+    "slides": {
+      "FR": 40,
+      "FL": 40,
+      "BR": 40,
+      "BL": 40,
+      "F": 40,
+      "B": 40,
+      "R": 1,
+      "L": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "LBS": {
+    "slides": {
+      "B": 1,
+      "R": 2,
+      "L": 2,
+      "F": 40,
+      "FR": 5,
+      "FL": 5
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "LBG": {
+    "slides": {
+      "FR": 40,
+      "FL": 40,
+      "F": 40,
+      "B": 40,
+      "R": 5,
+      "L": 5
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "VP": {
+    "slides": {
+      "BR": 1,
+      "BL": 1,
+      "B": 1,
+      "F": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "LK": {
+    "slides": {
+      "FR": 5,
+      "FL": 5,
+      "BR": 5,
+      "BL": 5,
+      "F": 5,
+      "R": 5,
+      "B": 5,
+      "L": 5
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "VH": {
+    "slides": {
+      "FR": 1,
+      "FL": 1,
+      "B": 1,
+      "F": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "CAS": {
+    "slides": {
+      "FR": 5,
+      "FL": 5,
+      "B": 1,
+      "R": 3,
+      "L": 3,
+      "F": 7
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "CAG": {
+    "slides": {
+      "B": 2,
+      "R": 3,
+      "L": 3,
+      "FR": 40,
+      "FL": 40,
+      "F": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "SWS": {
+    "slides": {
+      "B": 1,
+      "FR": 1,
+      "FL": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "SWG": {
+    "slides": {
+      "B": 1,
+      "FR": 3,
+      "FL": 3,
+      "F": 3
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "GH": {
+    "slides": {
+      "FR": 40,
+      "FL": 40,
+      "BR": 40,
+      "BL": 40,
+      "F": 40,
+      "R": 40,
+      "B": 40,
+      "L": 40
+    },
+    "jumps": [
+      [
+        0,
+        2
+      ]
+    ],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": [
+      [
+        {
+          "jumps": [
+            [
+              0,
+              2
+            ]
+          ],
+          "slides": {},
+          "canContinueAfterCapture": false
+        },
+        {
+          "jumps": [],
+          "slides": {
+            "F": 40
+          }
+        }
+      ]
+    ]
+  },
+  "GE": {
+    "slides": {
+      "FR": 40,
+      "FL": 40,
+      "BR": 40,
+      "BL": 40,
+      "F": 40,
+      "R": 40,
+      "B": 40,
+      "L": 40
+    },
+    "jumps": [
+      [
+        2,
+        2
+      ],
+      [
+        -2,
+        2
+      ]
+    ],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": [
+      [
+        {
+          "jumps": [
+            [
+              2,
+              2
+            ]
+          ],
+          "slides": {},
+          "canContinueAfterCapture": false
+        },
+        {
+          "jumps": [],
+          "slides": {
+            "FR": 40
+          }
+        }
+      ],
+      [
+        {
+          "jumps": [
+            [
+              -2,
+              2
+            ]
+          ],
+          "slides": {},
+          "canContinueAfterCapture": false
+        },
+        {
+          "jumps": [],
+          "slides": {
+            "FL": 40
+          }
+        }
+      ]
+    ]
+  },
+  "SPS": {
+    "slides": {
+      "F": 40,
+      "R": 1,
+      "B": 1,
+      "L": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "SPG": {
+    "slides": {
+      "B": 2,
+      "R": 3,
+      "L": 3,
+      "F": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "VL": {
+    "slides": {
+      "F": 40,
+      "R": 1,
+      "B": 1,
+      "L": 1,
+      "FR": 1,
+      "FL": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "GL": {
+    "slides": {
+      "B": 1,
+      "R": 2,
+      "L": 2,
+      "F": 40,
+      "FR": 3,
+      "FL": 3
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "FIT": {
+    "slides": {
+      "F": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "GTG": {
+    "slides": {
+      "F": 1,
+      "R": 40,
+      "B": 40,
+      "L": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "CBS": {
+    "slides": {
+      "FR": 3,
+      "FL": 3,
+      "B": 1,
+      "R": 3,
+      "L": 3,
+      "F": 5
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "CBG": {
+    "slides": {
+      "B": 2,
+      "R": 3,
+      "L": 3,
+      "F": 40,
+      "FR": 5,
+      "FL": 5
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "RDG": {
+    "slides": {
+      "F": 40,
+      "R": 40,
+      "B": 40,
+      "L": 40,
+      "BR": 3,
+      "BL": 3,
+      "FR": 40,
+      "FL": 40
+    },
+    "jumps": [
+      [
+        3,
+        0
+      ],
+      [
+        -3,
+        0
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        -3
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        -3,
+        3
+      ]
+    ],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "GEL": {
+    "slides": {
+      "FR": 3,
+      "FL": 3
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [
+      "F",
+      "R",
+      "BR",
+      "B",
+      "BL",
+      "L"
+    ],
+    "compoundMoves": []
+  },
+  "D": {
+    "slides": {
+      "F": 1,
+      "FR": 1,
+      "FL": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "MUG": {
+    "slides": {
+      "F": 40,
+      "B": 40,
+      "FR": 40,
+      "FL": 40
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "GB": {
+    "slides": {
+      "F": 1,
+      "B": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  },
+  "P": {
+    "slides": {
+      "F": 1
+    },
+    "jumps": [],
+    "tripleSlashedArrowDirs": [],
+    "compoundMoves": []
+  }
+}
